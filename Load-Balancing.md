@@ -1,6 +1,6 @@
 # Setting up a REST Load Balancer
 
-DICOM load balancing is hard/unknown, so the idea is to convert the DICOM requests into HTTP peering REST requests and load balance that with an [nginx][http://nginx.com] reverse proxy.  
+DICOM load balancing is hard/unknown, so the idea is to convert the DICOM requests into HTTP peering REST requests and load balance that with an [nginx](http://nginx.com) reverse proxy.  
 
 Setting it up on a running system:
 
