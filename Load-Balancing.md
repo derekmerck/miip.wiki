@@ -14,7 +14,7 @@ cirr2$ docker stop archive-forwarder
 
 ### 2. Create workers
 
-No need to expose ports b/c we won't be communicating with them directly.  Restart on failure sometimes useful if the database is in a possibly inconsistent state on first startup.
+No need to expose ports b/c we won't be communicating with them directly.  Could also remove the DICOM server entirely in the configuration file, but it seems easiest to just reuse the `archive-connect` config. Restart on failure sometimes useful if the database is in a possibly inconsistent state on first startup.
 
 ```
 $ docker run --name orthanc0 -d --restart on-failure --link db:postgres -v /research/orthanc-connect/orthanc.json:/etc/orthanc/orthanc.json:ro -v /research/orthanc-archive/db:/var/lib/orthanc/db:rw jodogne/orthanc-plugins
